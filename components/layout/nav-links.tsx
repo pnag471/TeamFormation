@@ -11,7 +11,8 @@ const links = [
   { href: "/student/intake", label: "Student Intake" },
   { href: "/student/profile-review", label: "Profiles" },
   { href: "/teams", label: "Teams" },
-  { href: "/tools", label: "AI Tools" }
+  { href: "/tools", label: "AI Tools" },
+  { href: "/research", label: "Research" }
 ] as const;
 
 export function NavLinks() {

@@ -14,7 +14,7 @@
 
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const GEMINI_MODEL = "gemini-1.5-flash";
+const GEMINI_MODEL = process.env.GEMINI_MODEL ?? "gemini-2.5-flash-preview-04-17";
 
 export async function callGeminiForJSON(prompt: string): Promise<unknown> {
   if (process.env.GEMINI_API_KEY) {
